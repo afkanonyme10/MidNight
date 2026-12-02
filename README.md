@@ -1,1 +1,12 @@
-sk-[A-Za-z0-9]{20,}|[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{6,}\.[A-Za-z0-9_-]{20,}...
+
+[database.py](https://github.com/user-attachments/files/35762161/database.py)
+[compose.yaml](https://github.com/user-attachments/files/35762160/compose.yaml)
+[client.py](https://github.com/user-attachments/files/35762159/client.py)
+[slash.py](https://github.com/user-attachments/files/35762156/slash.py)
+[roles.py](https://github.com/user-attachments/files/35762155/roles.py)
+[music.py](https://github.com/user-attachments/files/35762154/music.py)
+[economy.py](https://github.com/user-attachments/files/35762153/economy.py)
+[config.py](https://github.com/user-attachments/files/35762152/config.py)
+[community.py](https://github.com/user-attachments/files/35762151/community.py)
+[applications.py](https://github.com/user-attachments/files/35762150/applications.py)
+[ai.py](https://github.com/user-attachments/files/35762148/ai.py)
